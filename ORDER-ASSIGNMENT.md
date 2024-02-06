@@ -28,9 +28,10 @@ Output in order manager
            quantity="1"
            unitPrice="12"
 />
+```
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/938020c4-d3c0-418d-8087-92fcfe77a3b8)
-
+``` XML
  <OrderItem 
            orderId="first_order"
            orderItemSeqId="2"
