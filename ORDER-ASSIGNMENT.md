@@ -188,7 +188,7 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/e69e99ae-be86-4866-8006-819cc43f69dc)
 
-## Added shiping method 
+### Added shiping method 
 ```xml
 <OrderItemShipGroup>
     <carrierPartyId>UPS</carrierPartyId>
@@ -323,7 +323,7 @@ output in order manager
 ```
 
 
-## Assign the role to the party 
+### Assign the role to the party 
 ```xml
 <PartyRole>
     <partyId>Mark_Tailor</partyId>
@@ -340,7 +340,7 @@ output in order manager
 output in order manager 
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/5ea7b55f-3d16-43a5-b8e1-d4eed3cd2c83)
 
-## Contact mech for shipping address and billing address
+### Contact mech for shipping address and billing address
 ```xml
 <ContactMech>
     <contactMechId>SHIP_ADD</contactMechId>
@@ -371,7 +371,7 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/94c507ba-7286-486e-8e29-71dfde979e28)
 
-## Contact mech for shipping address and billing phone number
+### Contact mech for shipping address and billing phone number
 ```xml
 <ContactMech>
     <contactMechId>PHONE_NUMBER</contactMechId>
@@ -400,7 +400,7 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/cc12cd88-2e6f-4e45-86a6-67fab4e1daf0)
 
-## Contact mech for email address 
+### Contact mech for email address 
 ```xml
 <ContactMech>
     <contactMechId>EMAIL</contactMechId>
@@ -417,7 +417,7 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/e69e99ae-be86-4866-8006-819cc43f69dc)
 
-## Added shiping method 
+### Added shiping method 
 ```xml
 <OrderItemShipGroup>
     <carrierPartyId>UPS</carrierPartyId>
@@ -431,7 +431,7 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6a601066-8217-4cbf-ac52-43d050e2b428)
 
-## Added payment method 
+### Added payment method 
 ```xml
 <PaymentMethod>
     <partyId>Mark_Tailor</partyId>
@@ -448,9 +448,7 @@ output in order manager
     <paymentStatus>PAYMENT_SETTLED</paymentStatus>
 </OrderPaymentPreference>
 <CreditCard cardNumber="4111 1111 1111 1111" cardType="CCT_DISCOVER" companyNameOnCard="HotWax Systems" expireDate="3/2027" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="1000" titleOnCard="Mark.Tailor"/>
-````
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
-```xml
+``![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/dd96da1e-c48d-439a-9230-ecb8a36ef729)```xml
 ## Activity 3
 <OrderHeader>
     <orderId>third_order</orderId>
@@ -619,10 +617,10 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/e69e99ae-be86-4866-8006-819cc43f69dc)
 
-## Added shiping method 
+### Added shiping method 
 ```xml
 <OrderItemShipGroup>
-    <carrierPartyId>UPS</carrierPartyId>
+    <carrierPartyId>FEDEX</carrierPartyId>
     <carrierRoleTypeId>CARRIER</carrierRoleTypeId>
     <orderId>third_order</orderId>
     <shipGroupSeqId>1</shipGroupSeqId>
@@ -631,8 +629,7 @@ output in order manager
 ```
 
 output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6a601066-8217-4cbf-ac52-43d050e2b428)
-
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/210672b9-5810-4651-be3d-299f9f0d3336)
 ### Added payment method 
 ```xml
 <PaymentMethod>
@@ -643,7 +640,7 @@ output in order manager
 
 <OrderPaymentPreference>
     <createdByUserLogin>pawan@11</createdByUserLogin>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
     <orderPaymentPreferenceId>10001</orderPaymentPreferenceId>
     <paymentMethodId>9015</paymentMethodId>
     <paymentMethodTypeId>CREDIT_CARD</paymentMethodTypeId>
@@ -713,13 +710,11 @@ Suite 4003
 Salt Lake City, UT
 Zip: 84101
 Phone: 888.405.2667
-
 OrderShipment:
-
 shipmentId: HwmDemo1000
 ### Completed Order
 ```xml
-```xml
+
 <OrderHeader>
     <orderId>fourth_order</orderId>
     <orderTypeId>SALES_ORDER</orderTypeId>
@@ -791,7 +786,7 @@ output in order manager
 ```
 
 
-## Assign the role to the party 
+### Assign the role to the party 
 ```xml
 <PartyRole>
     <partyId>Mark_Tailor</partyId>
@@ -808,7 +803,7 @@ output in order manager
 output in order manager 
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/5ea7b55f-3d16-43a5-b8e1-d4eed3cd2c83)
 
-## Contact mech for shipping address and billing address
+### Contact mech for shipping address and billing address
 ```xml
 <ContactMech>
     <contactMechId>SHIP_ADD</contactMechId>
@@ -839,7 +834,7 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/94c507ba-7286-486e-8e29-71dfde979e28)
 
-## Contact mech for shipping address and billing phone number
+### Contact mech for shipping address and billing phone number
 ```xml
 <ContactMech>
     <contactMechId>PHONE_NUMBER</contactMechId>
@@ -868,7 +863,7 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/cc12cd88-2e6f-4e45-86a6-67fab4e1daf0)
 
-## Contact mech for email address 
+### Contact mech for email address 
 ```xml
 <ContactMech>
     <contactMechId>EMAIL</contactMechId>
@@ -899,7 +894,7 @@ output in order manager
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6a601066-8217-4cbf-ac52-43d050e2b428)
 
-## Added payment method 
+### Added payment method 
 ```xml
 <PaymentMethod>
     <partyId>Mark_Tailor</partyId>
