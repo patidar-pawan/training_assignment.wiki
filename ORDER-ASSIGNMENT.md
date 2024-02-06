@@ -373,7 +373,7 @@ output in order manager
 
 ## Activity 3
 
-### Second order cancelled
+### Second order created 
 ``` xml
 <OrderHeader 
          orderId="third_order"
@@ -394,7 +394,7 @@ output in order manager
 ### Product added in order item 
 ``` xml
  <OrderItem  
-           orderId="second_order "
+           orderId="third_order "
            orderItemSeqId="1"
            orderItemTypeId="WORK_ORDER_ITEM"
            statusId="ITEM_APPROED"
@@ -408,7 +408,7 @@ output in order manager
 ### Product added in order item
 ``` xml
  <OrderItem 
-           orderId="second_order"
+           orderId="third_order"
            orderItemSeqId="2"
            orderItemTypeId="WORK_ORDER_ITEM"
            statusId="ITEM_APPROVED"
@@ -428,7 +428,7 @@ output in order manager
 
 <OrderRole 
           partyId="Mark_Tailor" 
-          orderId="second_order" 
+          orderId="third_order" 
           roleTypeId="CUSTOMER" 
 />
 ```
@@ -453,13 +453,13 @@ output in order manager
 <OrderContactMech 
                 contactMechId="SHIP_ADD" 
                 contactMechPurposeTypeId="SHIPPING_LOCATION" 
-                orderId="second_order"/> 
+                orderId="third_order"/> 
                 
 
 <OrderContactMech 
                 contactMechId="SHIP_ADD" 
                 contactMechPurposeTypeId="BILLING_LOCATION" 
-                orderId="second_order"/> 
+                orderId="third_order"/> 
 ```
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/f9b907fc-3059-4bdd-8738-52fc9ce6956d)
@@ -483,13 +483,13 @@ output in order manager
 <OrderContactMech 
                 contactMechId="PHONE_NUMBER" 
                 contactMechPurposeTypeId="PHONE_BILLING" 
-                orderId="second_order"/> 
+                orderId="third_order"/> 
 
 
 <OrderContactMech 
                 contactMechId="PHONE_NUMBER" 
                 contactMechPurposeTypeId="PHONE_SHIPPING" 
-                orderId="second_order"/> 
+                orderId="third_order"/> 
 ```
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/bf682937-2e7e-4616-bf97-bc8ef37b2a77)
@@ -507,7 +507,7 @@ output in order manager
 <OrderContactMech 
                 contactMechId="EMAIL" 
                 contactMechPurposeTypeId="BILLING_EMAIL" 
-                orderId="second_order"
+                orderId="third_order"
 /> 
 
 ``` 
