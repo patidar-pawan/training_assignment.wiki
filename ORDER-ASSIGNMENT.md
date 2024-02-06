@@ -1,24 +1,24 @@
 ## Activity 1
-Order Id: HWMDEMO1000
-Order Status: Created
-Order Items: any two products from catalog.
-Order Items Status: Created
-Customer Name: Mark Tailor
-Shipping Address:
-HotWax Media Inc.
-136 S MAIN ST #A200
-Salt Lake City, UT, USA
-Zip: 84101
-Phone: 877.736.4080
-Email Address: mark.tailor@hotwaxmedia.com
-Shipping Method: UPS Ground
-Billing Method: Credit Card - Visa 4111 1111 1111 1111
-Billing Address:
-HotWax Media Inc.
-136 S MAIN ST #A200
-Salt Lake City, UT, USA
-Zip: 84101
-Phone: 877.736.4080
+* Order Id: HWMDEMO1000
+* Order Status: Created
+* Order Items: any two products from catalog.
+* Order Items Status: Created
+* Customer Name: Mark Tailor
+* Shipping Address:
+> HotWax Media Inc.
+> 136 S MAIN ST #A200
+> Salt Lake City, UT, USA
+> Zip: 84101
+* Phone: 877.736.4080
+* Email Address: mark.tailor@hotwaxmedia.com
+* Shipping Method: UPS Ground
+* Billing Method: Credit Card - Visa 4111 1111 1111 1111
+* Billing Address:
+> HotWax Media Inc.
+> 136 S MAIN ST #A200
+> Salt Lake City, UT, USA
+> Zip: 84101
+* Phone: 877.736.4080
 ### Created Order
 ```xml
 <OrderHeader 
@@ -66,7 +66,7 @@ output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6fec5c66-49fd-4de5-9eed-77eea3a3f2a8)
 
 
-## Created party and then person 
+### Created party and then person 
 ``` xml
 <Party 
           partyId="Mark_Tailor" 
