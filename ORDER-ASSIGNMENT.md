@@ -190,6 +190,8 @@ output in order manager
             paymentStatus="PAYMENT_SETTLED"
 /> 
 ```
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
+
 ## Activity 2
 
 ### Second order approved 
@@ -367,6 +369,182 @@ output in order manager
 
 
 <CreditCard cardNumber="4111111111111111" cardType="CCT_DISCOVER" expireDate="03/2029" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="10001"/>
+
+
+## Activity 3
+
+### Second order cancelled
+``` xml
+<OrderHeader 
+         orderId="third_order"
+         orderTypeId="SALES_ORDER"
+         orderName="personal_order"
+         salesChannelEnumId="WEB_SALES_CHANNEL"
+         orderDate="2024-01-31 15:05:00"
+         createdDate="2024-01-31 15:35:00"
+         productStoreId="9000"
+         currencyUom="USD"
+         statusId="ORDER_CREATED"
+         createdBy="pawan@11"
+         webSiteId="WebStore"
+/>
+```
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/a74a14f5-6cb9-467a-b63c-dd8f0a8cb6a9)
+### Product added in order item 
+``` xml
+ <OrderItem  
+           orderId="second_order "
+           orderItemSeqId="1"
+           orderItemTypeId="WORK_ORDER_ITEM"
+           statusId="ITEM_APPROED"
+           productId="product121"
+           quantity="1"
+           unitPrice="12"
+/>
+```
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/d15475d6-840d-463a-b8a7-e23ed4540c8d)
+### Product added in order item
+``` xml
+ <OrderItem 
+           orderId="second_order"
+           orderItemSeqId="2"
+           orderItemTypeId="WORK_ORDER_ITEM"
+           statusId="ITEM_APPROVED"
+           productId="ppp11"
+           quantity="1"
+           unitPrice="12"
+/>
+```
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/b232a4ce-c6a1-4eb3-bee5-8123b5e1b81f)
+### Assign Role to the party
+```xml
+<PartyRole 
+          partyId="Mark_Tailor" 
+          roleTypeId="CUSTOMER"/> 
+
+
+<OrderRole 
+          partyId="Mark_Tailor" 
+          orderId="second_order" 
+          roleTypeId="CUSTOMER" 
+/>
+```
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/51d39c02-02ee-4dfc-8f10-539855c5d98f)
+
+### Contact mech for shipping address and billing address
+``` xml
+<ContactMech 
+          contactMechId="SHIP_ADD"
+          contactMechTypeId="POSTAL_ADDRESS" 
+/> 
+
+
+ <PostalAddress 
+               address1="HotWax Media Inc." 
+               address2=" 136 S MAIN ST #A200 Salt Lake City, UT, USA"  
+               contactMechId="SHIP_ADD" 
+               countryGeoId="USA" 
+               postalCode="84101"
+/>  
+<OrderContactMech 
+                contactMechId="SHIP_ADD" 
+                contactMechPurposeTypeId="SHIPPING_LOCATION" 
+                orderId="second_order"/> 
+                
+
+<OrderContactMech 
+                contactMechId="SHIP_ADD" 
+                contactMechPurposeTypeId="BILLING_LOCATION" 
+                orderId="second_order"/> 
+```
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/f9b907fc-3059-4bdd-8738-52fc9ce6956d)
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/2cf05d97-2709-4504-b36f-8f1d19b2ed06)
+
+
+###  Contact mech for shipping address and billing phone number
+``` xml
+<ContactMech
+                contactMechId="PHONE_NUMBER" 
+                contactMechTypeId="TELECOM_NUMBER" 
+/>  
+
+
+<TelecomNumber 
+            areaCode="84101" 
+            contactMechId="PHONE_NUMBER" 
+            contactNumber=" 8777364080"
+/> 
+
+<OrderContactMech 
+                contactMechId="PHONE_NUMBER" 
+                contactMechPurposeTypeId="PHONE_BILLING" 
+                orderId="second_order"/> 
+
+
+<OrderContactMech 
+                contactMechId="PHONE_NUMBER" 
+                contactMechPurposeTypeId="PHONE_SHIPPING" 
+                orderId="second_order"/> 
+```
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/bf682937-2e7e-4616-bf97-bc8ef37b2a77)
+
+
+### Email address of billing location
+``` xml
+<ContactMech 
+            contactMechId="EMAIL" 
+            contactMechTypeId="EMAIL_ADDRESS" 
+            infoString="patidarpawan944@gmail.com"
+/>
+
+
+<OrderContactMech 
+                contactMechId="EMAIL" 
+                contactMechPurposeTypeId="BILLING_EMAIL" 
+                orderId="second_order"
+/> 
+
+``` 
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6082066a-df67-4fc5-b132-c95de00b4e00)
+
+### shiping method
+``` xml
+<OrderItemShipGroup 
+            carrierPartyId="FEDEX" 
+            carrierRoleTypeId="CARRIER"  
+            orderId="first_order" 
+            shipGroupSeqId="1" 
+            shipmentMethodTypeId="GROUND"
+/> 
+``` 
+output in order manager 
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/1e43a593-a3ae-46a8-8fa8-79c5a17b86c6)
+
+
+<PaymentMethod 
+            partyId="Mark_Tailor" 
+            paymentMethodId="9015" 
+            paymentMethodTypeId="EXD_COM"
+/>
+
+
+<OrderPaymentPreference 
+            createdByUserLogin="pawan@11" 
+            orderId="third_order" 
+            orderPaymentPreferenceId="10001" 
+            paymentMethodId="9015" 
+            paymentMethodTypeId="EXD_COM" 
+            paymentStatus="PAYMENT_SETTLED"
+/> 
+
+
 
 
 
