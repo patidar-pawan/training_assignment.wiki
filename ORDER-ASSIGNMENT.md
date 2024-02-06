@@ -552,7 +552,7 @@ output in order manager
 
 ## ACTIVITY 4
 
-### Created Order
+### Completed Order
 ```xml
 <OrderHeader 
          orderId="first_order"
