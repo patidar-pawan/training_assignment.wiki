@@ -268,8 +268,7 @@ output in order manager
 ```
 
 Output in order manager 
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/888a8bb1-e58e-4a34-8279-4f3620970357)
-
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/5030b4f2-7ae1-4bfa-8e93-826120e942c8)
 ### Assign status to order
 ```xml
 <OrderStatus>
@@ -452,8 +451,9 @@ output in order manager
 ````
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
 ```xml
+## Activity 3
 <OrderHeader>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
     <orderTypeId>SALES_ORDER</orderTypeId>
     <orderName>personal_order</orderName>
     <salesChannelEnumId>WEB_SALES_CHANNEL</salesChannelEnumId>
@@ -473,7 +473,7 @@ Output in order manager
 ### Assign status to order
 ```xml
 <OrderStatus>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
     <orderStatusId>8000</orderStatusId>
     <statusId>ORDER_CREATED</statusId>
     <statusUserLogin>pawan@11</statusUserLogin>
@@ -484,7 +484,7 @@ Output in order manager
 
 ```xml
 <OrderItem>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
     <orderItemSeqId>1</orderItemSeqId>
     <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
     <statusId>ITEM_CREATED</statusId>
@@ -498,7 +498,7 @@ output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/938020c4-d3c0-418d-8087-92fcfe77a3b8)
 ```xml
 <OrderItem>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
     <orderItemSeqId>1</orderItemSeqId>
     <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
     <statusId>ITEM_CREATED</statusId>
@@ -535,7 +535,7 @@ output in order manager
 
 <OrderRole>
     <partyId>Mark_Tailor</partyId>
-    <orderId>second_order</orderId>
+    <orderId>third_order</orderId>
     <roleTypeId>CUSTOMER</roleTypeId>
 </OrderRole>
 ```
@@ -561,13 +561,13 @@ output in order manager
 <OrderContactMech>
     <contactMechId>SHIP_ADD</contactMechId>
     <contactMechPurposeTypeId>SHIPPING_LOCATION</contactMechPurposeTypeId>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
 </OrderContactMech>
 
 <OrderContactMech>
     <contactMechId>SHIP_ADD</contactMechId>
     <contactMechPurposeTypeId>BILLING_LOCATION</contactMechPurposeTypeId>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
 </OrderContactMech>
 ```
 
@@ -590,13 +590,13 @@ output in order manager
 <OrderContactMech>
     <contactMechId>PHONE_NUMBER</contactMechId>
     <contactMechPurposeTypeId>PHONE_BILLING</contactMechPurposeTypeId>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
 </OrderContactMech>
 
 <OrderContactMech>
     <contactMechId>PHONE_NUMBER</contactMechId>
     <contactMechPurposeTypeId>PHONE_SHIPPING</contactMechPurposeTypeId>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
 </OrderContactMech>
 ```
 
@@ -614,7 +614,7 @@ output in order manager
 <OrderContactMech>
     <contactMechId>EMAIL</contactMechId>
     <contactMechPurposeTypeId>BILLING_EMAIL</contactMechPurposeTypeId>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
 </OrderContactMech>
 ```
 output in order manager
@@ -625,7 +625,7 @@ output in order manager
 <OrderItemShipGroup>
     <carrierPartyId>UPS</carrierPartyId>
     <carrierRoleTypeId>CARRIER</carrierRoleTypeId>
-    <orderId>first_order</orderId>
+    <orderId>third_order</orderId>
     <shipGroupSeqId>1</shipGroupSeqId>
     <shipmentMethodTypeId>GROUND</shipmentMethodTypeId>
 </OrderItemShipGroup>
