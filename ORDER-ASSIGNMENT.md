@@ -19,196 +19,216 @@
 > Salt Lake City, UT, USA
 > Zip: 84101
 * Phone: 877.736.4080
-### Created Order
 ```xml
-<OrderHeader 
-         orderId="first_order"
-         orderTypeId="SALES_ORDER"
-         orderName="personal_order"
-         salesChannelEnumId="WEB_SALES_CHANNEL"
-         orderDate="2024-01-31 15:05:00"
-         createdDate="2024-01-31 15:35:00"
-         productStoreId="9000"
-         currencyUom="USD"
-         statusId="ORDER_CREATED"
-         createdBy="pawan@11"
-         webSiteId="WebStore"
-/>
+<OrderHeader>
+    <orderId>first_order</orderId>
+    <orderTypeId>SALES_ORDER</orderTypeId>
+    <orderName>personal_order</orderName>
+    <salesChannelEnumId>WEB_SALES_CHANNEL</salesChannelEnumId>
+    <orderDate>2024-01-31 15:05:00</orderDate>
+    <createdDate>2024-01-31 15:35:00</createdDate>
+    <productStoreId>9000</productStoreId>
+    <currencyUom>USD</currencyUom>
+    <statusId>ORDER_CREATED</statusId>
+    <createdBy>pawan@11</createdBy>
+    <webSiteId>WebStore</webSiteId>
+</OrderHeader>
 ```
+
 Output in order manager 
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/888a8bb1-e58e-4a34-8279-4f3620970357)
 
-### Add product to order item
-``` xml
- <OrderItem  
-           orderId="first_order "
-           orderItemSeqId="1"
-           orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_CREATED"
-           productId="product121"
-           quantity="1"
-           unitPrice="12"
-/>
+### Assign status to order
+```xml
+<OrderStatus>
+    <orderId>first_order</orderId>
+    <orderStatusId>8000</orderStatusId>
+    <statusId>ORDER_CREATED</statusId>
+    <statusUserLogin>pawan@11</statusUserLogin>
+</OrderStatus>
 ```
+### Add product to order item
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/a3d9b9ac-89fd-40dd-a4b1-ab91713fd2df)
+
+```xml
+<OrderItem>
+    <orderId>first_order</orderId>
+    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
+    <statusId>ITEM_CREATED</statusId>
+    <productId>product121</productId>
+    <quantity>1</quantity>
+    <unitPrice>12</unitPrice>
+</OrderItem>
+```
+
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/938020c4-d3c0-418d-8087-92fcfe77a3b8)
-``` XML
- <OrderItem 
-           orderId="first_order"
-           orderItemSeqId="2"
-           orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_CREATED"
-           productId="ppp11"
-           quantity="1"
-           unitPrice="12"
-/>
+```xml
+<OrderItem>
+    <orderId>first_order</orderId>
+    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
+    <statusId>ITEM_CREATED</statusId>
+    <productId>product121</productId>
+    <quantity>1</quantity>
+    <unitPrice>12</unitPrice>
+</OrderItem>
 ```
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6fec5c66-49fd-4de5-9eed-77eea3a3f2a8)
 
 
 ### Created party and then person 
-``` xml
-<Party 
-          partyId="Mark_Tailor" 
-          partyTypeId="PERSON" 
-         statusId="PARTY_ENABLED"
-/>
+```xml
+<Party>
+    <partyId>Mark_Tailor</partyId>
+    <partyTypeId>PERSON</partyTypeId>
+    <statusId>PARTY_ENABLED</statusId>
+</Party>
 
-
- <Person 
-        partyId="Mark_Tailor"
-        firstName="Mark" 
-        lastName=" Tailor" 
- /> 
- ```
+<Person>
+    <partyId>Mark_Tailor</partyId>
+    <firstName>Mark</firstName>
+    <lastName>Tailor</lastName>
+</Person>
+```
 
 
 ## Assign the role to the party 
-``` xml
-    
-<PartyRole 
-          partyId="Mark_Tailor" 
-          roleTypeId="CUSTOMER"/> 
+```xml
+<PartyRole>
+    <partyId>Mark_Tailor</partyId>
+    <roleTypeId>CUSTOMER</roleTypeId>
+</PartyRole>
 
-
-<OrderRole 
-          partyId="Mark_Tailor" 
-          orderId="second_order" 
-          roleTypeId="CUSTOMER" 
-/>
+<OrderRole>
+    <partyId>Mark_Tailor</partyId>
+    <orderId>second_order</orderId>
+    <roleTypeId>CUSTOMER</roleTypeId>
+</OrderRole>
 ```
+
 output in order manager 
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/5ea7b55f-3d16-43a5-b8e1-d4eed3cd2c83)
 
 ## Contact mech for shipping address and billing address
+```xml
+<ContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechTypeId>POSTAL_ADDRESS</contactMechTypeId>
+</ContactMech>
+
+<PostalAddress>
+    <address1>HotWax Media Inc.</address1>
+    <address2>136 S MAIN ST #A200 Salt Lake City, UT, USA</address2>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <countryGeoId>USA</countryGeoId>
+    <postalCode>84101</postalCode>
+</PostalAddress>
+
+<OrderContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechPurposeTypeId>SHIPPING_LOCATION</contactMechPurposeTypeId>
+    <orderId>first_order</orderId>
+</OrderContactMech>
+
+<OrderContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechPurposeTypeId>BILLING_LOCATION</contactMechPurposeTypeId>
+    <orderId>first_order</orderId>
+</OrderContactMech>
 ```
-<ContactMech 
-          contactMechId="SHIP_ADD"
-          contactMechTypeId="POSTAL_ADDRESS" 
-/> 
 
-
- <PostalAddress 
-               address1="HotWax Media Inc." 
-               address2=" 136 S MAIN ST #A200 Salt Lake City, UT, USA"  
-               contactMechId="SHIP_ADD" 
-               countryGeoId="USA" 
-               postalCode="84101"
-/>  
-<OrderContactMech 
-                contactMechId="SHIP_ADD" 
-                contactMechPurposeTypeId="SHIPPING_LOCATION" 
-                orderId="first_order"/> 
-                
-
-<OrderContactMech 
-                contactMechId="SHIP_ADD" 
-                contactMechPurposeTypeId="BILLING_LOCATION" 
-                orderId="first_order"/> 
-
-```
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/94c507ba-7286-486e-8e29-71dfde979e28)
 
 ## Contact mech for shipping address and billing phone number
-``` xml
-<ContactMech
-                contactMechId="PHONE_NUMBER" 
-                contactMechTypeId="TELECOM_NUMBER" 
-/>  
+```xml
+<ContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechTypeId>TELECOM_NUMBER</contactMechTypeId>
+</ContactMech>
 
+<TelecomNumber>
+    <areaCode>84101</areaCode>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactNumber>8777364080</contactNumber>
+</TelecomNumber>
 
-<TelecomNumber 
-            areaCode="84101" 
-            contactMechId="PHONE_NUMBER" 
-            contactNumber=" 8777364080"
-/> 
+<OrderContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechPurposeTypeId>PHONE_BILLING</contactMechPurposeTypeId>
+    <orderId>first_order</orderId>
+</OrderContactMech>
 
-<OrderContactMech 
-                contactMechId="PHONE_NUMBER" 
-                contactMechPurposeTypeId="PHONE_BILLING" 
-                orderId="first_order"/> 
-
-
-<OrderContactMech 
-                contactMechId="PHONE_NUMBER" 
-                contactMechPurposeTypeId="PHONE_SHIPPING" 
-                orderId="first_order"/> 
-
+<OrderContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechPurposeTypeId>PHONE_SHIPPING</contactMechPurposeTypeId>
+    <orderId>first_order</orderId>
+</OrderContactMech>
 ```
+
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/cc12cd88-2e6f-4e45-86a6-67fab4e1daf0)
 
 ## Contact mech for email address 
-``` xml
+```xml
+<ContactMech>
+    <contactMechId>EMAIL</contactMechId>
+    <contactMechTypeId>EMAIL_ADDRESS</contactMechTypeId>
+    <infoString>patidarpawan944@gmail.com</infoString>
+</ContactMech>
 
-<ContactMech 
-            contactMechId="EMAIL" 
-            contactMechTypeId="EMAIL_ADDRESS" 
-            infoString="patidarpawan944@gmail.com"
-/>
-
-
-<OrderContactMech 
-                contactMechId="EMAIL" 
-                contactMechPurposeTypeId="BILLING_EMAIL" 
-                orderId="first_order"
-/> 
+<OrderContactMech>
+    <contactMechId>EMAIL</contactMechId>
+    <contactMechPurposeTypeId>BILLING_EMAIL</contactMechPurposeTypeId>
+    <orderId>first_order</orderId>
+</OrderContactMech>
 ```
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/e69e99ae-be86-4866-8006-819cc43f69dc)
 
 ## Added shiping method 
-``` xml
-<OrderItemShipGroup 
-            carrierPartyId="UPS" 
-            carrierRoleTypeId="CARRIER"  
-            orderId="first_order" 
-            shipGroupSeqId="1" 
-            shipmentMethodTypeId="GROUND"
-/> 
+```xml
+<OrderItemShipGroup>
+    <carrierPartyId>UPS</carrierPartyId>
+    <carrierRoleTypeId>CARRIER</carrierRoleTypeId>
+    <orderId>first_order</orderId>
+    <shipGroupSeqId>1</shipGroupSeqId>
+    <shipmentMethodTypeId>GROUND</shipmentMethodTypeId>
+</OrderItemShipGroup>
 ```
+
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6a601066-8217-4cbf-ac52-43d050e2b428)
 
 ## Added payment method 
-``` xml 
+```xml
+<PaymentMethod>
+    <partyId>Mark_Tailor</partyId>
+    <paymentMethodId>9015</paymentMethodId>
+    <paymentMethodTypeId>CREDIT_CARD</paymentMethodTypeId>
+</PaymentMethod>
 
-<PaymentMethod 
-            partyId="Mark_Tailor" 
-            paymentMethodId="9015" 
-            paymentMethodTypeId="CREDIT_CARD"
-/>
+<OrderPaymentPreference>
+    <createdByUserLogin>pawan@11</createdByUserLogin>
+    <orderId>first_order</orderId>
+    <orderPaymentPreferenceId>10001</orderPaymentPreferenceId>
+    <paymentMethodId>9015</paymentMethodId>
+    <paymentMethodTypeId>CREDIT_CARD</paymentMethodTypeId>
+    <paymentStatus>PAYMENT_SETTLED</paymentStatus>
+</OrderPaymentPreference>
+<CreditCard>
+    <cardNumber>4111 1111 1111 1111</cardNumber>
+    <cardType>CCT_VISA</cardType>
+  
+    
+    <firstNameOnCard>Mark</firstNameOnCard>
+    <lastNameOnCard>Tailor</lastNameOnCard>
+    <paymentMethodId>9015</paymentMethodId>
+    <titleOnCard>Mark.Tailor</titleOnCard>
+</CreditCard>
 
-
-<OrderPaymentPreference 
-            createdByUserLogin="pawan@11" 
-            orderId="first_order" 
-            orderPaymentPreferenceId="10001" 
-            paymentMethodId="9015" 
-            paymentMethodTypeId="CREDIT_CARD" 
-            paymentStatus="PAYMENT_SETTLED"
-/> 
 ```
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
 
@@ -234,180 +254,7 @@ Salt Lake City, UT, USA
 Zip: 84101
 Phone: 877.736.4080
 ``` xml
-<OrderHeader 
-         orderId="second_order"
-         orderTypeId="SALES_ORDER"
-         orderName="personal_order"
-         salesChannelEnumId="WEB_SALES_CHANNEL"
-         orderDate="2024-01-31 15:05:00"
-         createdDate="2024-01-31 15:35:00"
-         productStoreId="9000"
-         currencyUom="USD"
-         statusId="ORDER_APPROVED"
-         createdBy="pawan@11"
-         webSiteId="WebStore"
-/>
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/726b1ecd-d344-49b6-8ee0-1ec8f4cd8aec)
-
-### Product added in order item 
-``` xml
- <OrderItem  
-           orderId="second_order "
-           orderItemSeqId="1"
-           orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_APPROED"
-           productId="product121"
-           quantity="1"
-           unitPrice="12"
-/>
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/d15475d6-840d-463a-b8a7-e23ed4540c8d)
-### Product added in order item
-``` xml
- <OrderItem 
-           orderId="second_order"
-           orderItemSeqId="2"
-           orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_APPROVED"
-           productId="ppp11"
-           quantity="1"
-           unitPrice="12"
-/>
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/b232a4ce-c6a1-4eb3-bee5-8123b5e1b81f)
-### Assign Role to the party
-```xml
-<PartyRole 
-          partyId="Mark_Tailor" 
-          roleTypeId="CUSTOMER"/> 
-
-
-<OrderRole 
-          partyId="Mark_Tailor" 
-          orderId="second_order" 
-          roleTypeId="CUSTOMER" 
-/>
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/51d39c02-02ee-4dfc-8f10-539855c5d98f)
-
-### Contact mech for shipping address and billing address
-``` xml
-<ContactMech 
-          contactMechId="SHIP_ADD"
-          contactMechTypeId="POSTAL_ADDRESS" 
-/> 
-
-
- <PostalAddress 
-               address1="HotWax Media Inc." 
-               address2=" 136 S MAIN ST #A200 Salt Lake City, UT, USA"  
-               contactMechId="SHIP_ADD" 
-               countryGeoId="USA" 
-               postalCode="84101"
-/>  
-<OrderContactMech 
-                contactMechId="SHIP_ADD" 
-                contactMechPurposeTypeId="SHIPPING_LOCATION" 
-                orderId="second_order"/> 
-                
-
-<OrderContactMech 
-                contactMechId="SHIP_ADD" 
-                contactMechPurposeTypeId="BILLING_LOCATION" 
-                orderId="second_order"/> 
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/f9b907fc-3059-4bdd-8738-52fc9ce6956d)
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/2cf05d97-2709-4504-b36f-8f1d19b2ed06)
-
-
-###  Contact mech for shipping address and billing phone number
-``` xml
-<ContactMech
-                contactMechId="PHONE_NUMBER" 
-                contactMechTypeId="TELECOM_NUMBER" 
-/>  
-
-
-<TelecomNumber 
-            areaCode="84101" 
-            contactMechId="PHONE_NUMBER" 
-            contactNumber=" 8777364080"
-/> 
-
-<OrderContactMech 
-                contactMechId="PHONE_NUMBER" 
-                contactMechPurposeTypeId="PHONE_BILLING" 
-                orderId="second_order"/> 
-
-
-<OrderContactMech 
-                contactMechId="PHONE_NUMBER" 
-                contactMechPurposeTypeId="PHONE_SHIPPING" 
-                orderId="second_order"/> 
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/bf682937-2e7e-4616-bf97-bc8ef37b2a77)
-
-
-### Email address of billing location
-``` xml
-<ContactMech 
-            contactMechId="EMAIL" 
-            contactMechTypeId="EMAIL_ADDRESS" 
-            infoString="patidarpawan944@gmail.com"
-/>
-
-
-<OrderContactMech 
-                contactMechId="EMAIL" 
-                contactMechPurposeTypeId="BILLING_EMAIL" 
-                orderId="second_order"
-/> 
-
-``` 
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6082066a-df67-4fc5-b132-c95de00b4e00)
-
-### shiping method
-``` xml
-<OrderItemShipGroup 
-            carrierPartyId="UPS" 
-            carrierRoleTypeId="CARRIER"  
-            orderId="first_order" 
-            shipGroupSeqId="1" 
-            shipmentMethodTypeId="GROUND"
-/> 
-``` 
-output in order manager 
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/1e43a593-a3ae-46a8-8fa8-79c5a17b86c6)
-
-
-<PaymentMethod 
-            partyId="Mark_Tailor" 
-            paymentMethodId="9015" 
-            paymentMethodTypeId="CREDIT_CARD"
-/>
-
-
-<OrderPaymentPreference 
-            createdByUserLogin="pawan@11" 
-            orderId="first_order" 
-            orderPaymentPreferenceId="10001" 
-            paymentMethodId="9015" 
-            paymentMethodTypeId="CREDIT_CARD" 
-            paymentStatus="PAYMENT_SETTLED"
-/> 
-
-
-
-<CreditCard cardNumber="4111111111111111" cardType="CCT_DISCOVER" expireDate="03/2029" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="10001"/>
-
+</OrderItem>
 
 ## Activity 3
 Order Id: HWMDEMO1001
@@ -430,180 +277,234 @@ HotWax Media Inc.
 Salt Lake City, UT, USA
 Zip: 84101
 Phone: 877.736.4080
-### Second order created 
+### Third order created 
 ``` xml
-<OrderHeader 
-         orderId="third_order"
-         orderTypeId="SALES_ORDER"
-         orderName="personal_order"
-         salesChannelEnumId="WEB_SALES_CHANNEL"
-         orderDate="2024-01-31 15:05:00"
-         createdDate="2024-01-31 15:35:00"
-         productStoreId="9000"
-         currencyUom="USD"
-         statusId="ORDER_CREATED"
-         createdBy="pawan@11"
-         webSiteId="WebStore"
-/>
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/a74a14f5-6cb9-467a-b63c-dd8f0a8cb6a9)
-### Product added in order item 
-``` xml
- <OrderItem  
-           orderId="third_order "
-           orderItemSeqId="1"
-           orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_CREATED"
-           productId="product121"
-           quantity="1"
-           unitPrice="12"
-/>
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/d15475d6-840d-463a-b8a7-e23ed4540c8d)
-### Product added in order item
-``` xml
- <OrderItem 
-           orderId="third_order"
-           orderItemSeqId="2"
-           orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_CREATED"
-           productId="ppp11"
-           quantity="1"
-           unitPrice="12"
-/>
-```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/b232a4ce-c6a1-4eb3-bee5-8123b5e1b81f)
-### Assign Role to the party
 ```xml
-<PartyRole 
-          partyId="Mark_Tailor" 
-          roleTypeId="CUSTOMER"/> 
-
-
-<OrderRole 
-          partyId="Mark_Tailor" 
-          orderId="third_order" 
-          roleTypeId="CUSTOMER" 
-/>
+<OrderHeader>
+    <orderId>third_order</orderId>
+    <orderTypeId>SALES_ORDER</orderTypeId>
+    <orderName>personal_order</orderName>
+    <salesChannelEnumId>WEB_SALES_CHANNEL</salesChannelEnumId>
+    <orderDate>2024-01-31 15:05:00</orderDate>
+    <createdDate>2024-01-31 15:35:00</createdDate>
+    <productStoreId>9000</productStoreId>
+    <currencyUom>USD</currencyUom>
+    <statusId>ORDER_CREATED</statusId>
+    <createdBy>pawan@11</createdBy>
+    <webSiteId>WebStore</webSiteId>
+</OrderHeader>
 ```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/51d39c02-02ee-4dfc-8f10-539855c5d98f)
 
-### Contact mech for shipping address and billing address
-``` xml
-<ContactMech 
-          contactMechId="SHIP_ADD"
-          contactMechTypeId="POSTAL_ADDRESS" 
-/> 
+Output in order manager 
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/888a8bb1-e58e-4a34-8279-4f3620970357)
 
-
- <PostalAddress 
-               address1="HotWax Media Inc." 
-               address2=" 136 S MAIN ST #A200 Salt Lake City, UT, USA"  
-               contactMechId="SHIP_ADD" 
-               countryGeoId="USA" 
-               postalCode="84101"
-/>  
-<OrderContactMech 
-                contactMechId="SHIP_ADD" 
-                contactMechPurposeTypeId="SHIPPING_LOCATION" 
-                orderId="third_order"/> 
-                
-
-<OrderContactMech 
-                contactMechId="SHIP_ADD" 
-                contactMechPurposeTypeId="BILLING_LOCATION" 
-                orderId="third_order"/> 
+### Assign status to order
+```xml
+<OrderStatus>
+    <orderId>third_order</orderId>
+    <orderStatusId>8000</orderStatusId>
+    <statusId>ORDER_CREATED</statusId>
+    <statusUserLogin>pawan@11</statusUserLogin>
+</OrderStatus>
 ```
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/f9b907fc-3059-4bdd-8738-52fc9ce6956d)
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/2cf05d97-2709-4504-b36f-8f1d19b2ed06)
-
-
-###  Contact mech for shipping address and billing phone number
-``` xml
-<ContactMech
-                contactMechId="PHONE_NUMBER" 
-                contactMechTypeId="TELECOM_NUMBER" 
-/>  
-
-
-<TelecomNumber 
-            areaCode="84101" 
-            contactMechId="PHONE_NUMBER" 
-            contactNumber=" 8777364080"
-/> 
-
-<OrderContactMech 
-                contactMechId="PHONE_NUMBER" 
-                contactMechPurposeTypeId="PHONE_BILLING" 
-                orderId="third_order"/> 
-
-
-<OrderContactMech 
-                contactMechId="PHONE_NUMBER" 
-                contactMechPurposeTypeId="PHONE_SHIPPING" 
-                orderId="third_order"/> 
+### Add product to order item
+```xml
+<OrderItem>
+    <orderId>third_order</orderId>
+    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
+    <statusId>ITEM_CREATED</statusId>
+    <productId>product121</productId>
+    <quantity>1</quantity>
+    <unitPrice>12</unitPrice>
+</OrderItem>
 ```
+
 output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/bf682937-2e7e-4616-bf97-bc8ef37b2a77)
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/938020c4-d3c0-418d-8087-92fcfe77a3b8)
+```xml
+<OrderItem>
+    <orderId>third_order</orderId>
+    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
+    <statusId>ITEM_CREATED</statusId>
+    <productId>product121</productId>
+    <quantity>1</quantity>
+    <unitPrice>12</unitPrice>
+</OrderItem>
+```
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6fec5c66-49fd-4de5-9eed-77eea3a3f2a8)
 
 
-### Email address of billing location
-``` xml
-<ContactMech 
-            contactMechId="EMAIL" 
-            contactMechTypeId="EMAIL_ADDRESS" 
-            infoString="patidarpawan944@gmail.com"
-/>
+### Created costomer mark 
+```xml
+<Party>
+    <partyId>Mark_Tailor</partyId>
+    <partyTypeId>PERSON</partyTypeId>
+    <statusId>PARTY_ENABLED</statusId>
+</Party>
+
+<Person>
+    <partyId>Mark_Tailor</partyId>
+    <firstName>Mark</firstName>
+    <lastName>Tailor</lastName>
+</Person>
+```
 
 
-<OrderContactMech 
-                contactMechId="EMAIL" 
-                contactMechPurposeTypeId="BILLING_EMAIL" 
-                orderId="third_order"
-/> 
+## Assign the role to the party 
+```xml
+<PartyRole>
+    <partyId>Mark_Tailor</partyId>
+    <roleTypeId>CUSTOMER</roleTypeId>
+</PartyRole>
 
-``` 
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6082066a-df67-4fc5-b132-c95de00b4e00)
+<OrderRole>
+    <partyId>Mark_Tailor</partyId>
+    <orderId>third_order</orderId>
+    <roleTypeId>CUSTOMER</roleTypeId>
+</OrderRole>
+```
 
-### shiping method
-``` xml
-<OrderItemShipGroup 
-            carrierPartyId="FEDEX" 
-            carrierRoleTypeId="CARRIER"  
-            orderId="first_order" 
-            shipGroupSeqId="1" 
-            shipmentMethodTypeId="GROUND"
-/> 
-``` 
 output in order manager 
-<PaymentMethod 
-            partyId="Mark_Tailor" 
-            paymentMethodId="9015" 
-            paymentMethodTypeId="EXD_COM"
-/>
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/5ea7b55f-3d16-43a5-b8e1-d4eed3cd2c83)
 
+## Contact mech for shipping address and billing address
+```xml
+<ContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechTypeId>POSTAL_ADDRESS</contactMechTypeId>
+</ContactMech>
 
-<OrderPaymentPreference 
-            createdByUserLogin="pawan@11" 
-            orderId="third_order" 
-            orderPaymentPreferenceId="10001" 
-            paymentMethodId="9015" 
-            paymentMethodTypeId="EXD_COM" 
-            paymentStatus="PAYMENT_SETTLED"
-/> 
-<OrderHeader 
-         orderId="third_order"
-         
-         statusId="ORDER_CANCELLED"
-/>
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/9e492aec-d909-4220-972e-3ef707e6d1a6)
+<PostalAddress>
+    <address1>HotWax Media Inc.</address1>
+    <address2>136 S MAIN ST #A200 Salt Lake City, UT, USA</address2>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <countryGeoId>USA</countryGeoId>
+    <postalCode>84101</postalCode>
+</PostalAddress>
 
+<OrderContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechPurposeTypeId>SHIPPING_LOCATION</contactMechPurposeTypeId>
+    <orderId>third_order</orderId>
+</OrderContactMech>
+
+<OrderContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechPurposeTypeId>BILLING_LOCATION</contactMechPurposeTypeId>
+    <orderId>third_order</orderId>
+</OrderContactMech>
+```
+
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/94c507ba-7286-486e-8e29-71dfde979e28)
+
+## Contact mech for shipping address and billing phone number
+```xml
+<ContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechTypeId>TELECOM_NUMBER</contactMechTypeId>
+</ContactMech>
+
+<TelecomNumber>
+    <areaCode>84101</areaCode>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactNumber>8777364080</contactNumber>
+</TelecomNumber>
+
+<OrderContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechPurposeTypeId>PHONE_BILLING</contactMechPurposeTypeId>
+    <orderId>third_order</orderId>
+</OrderContactMech>
+
+<OrderContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechPurposeTypeId>PHONE_SHIPPING</contactMechPurposeTypeId>
+    <orderId>third_order</orderId>
+</OrderContactMech>
+```
+
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/cc12cd88-2e6f-4e45-86a6-67fab4e1daf0)
+
+## Contact mech for email address 
+```xml
+<ContactMech>
+    <contactMechId>EMAIL</contactMechId>
+    <contactMechTypeId>EMAIL_ADDRESS</contactMechTypeId>
+    <infoString>patidarpawan944@gmail.com</infoString>
+</ContactMech>
+
+<OrderContactMech>
+    <contactMechId>EMAIL</contactMechId>
+    <contactMechPurposeTypeId>BILLING_EMAIL</contactMechPurposeTypeId>
+    <orderId>third_order</orderId>
+</OrderContactMech>
+```
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/e69e99ae-be86-4866-8006-819cc43f69dc)
+
+## Added shiping method 
+```xml
+<OrderItemShipGroup>
+    <carrierPartyId>FEDEX</carrierPartyId>
+    <carrierRoleTypeId>CARRIER</carrierRoleTypeId>
+    <orderId>third_order</orderId>
+    <shipGroupSeqId>1</shipGroupSeqId>
+    <shipmentMethodTypeId>GROUND</shipmentMethodTypeId>
+</OrderItemShipGroup>
+```
+
+output in order manager
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6a601066-8217-4cbf-ac52-43d050e2b428)
+
+## Added payment method 
+```xml
+<PaymentMethod>
+    <partyId>Mark_Tailor</partyId>
+    <paymentMethodId>9015</paymentMethodId>
+    <paymentMethodTypeId>CREDIT_CARD</paymentMethodTypeId>
+</PaymentMethod>
+
+<OrderPaymentPreference>
+    <createdByUserLogin>pawan@11</createdByUserLogin>
+    <orderId>third_order</orderId>
+    <orderPaymentPreferenceId>10001</orderPaymentPreferenceId>
+    <paymentMethodId>9015</paymentMethodId>
+    <paymentMethodTypeId>CREDIT_CARD</paymentMethodTypeId>
+    <paymentStatus>PAYMENT_SETTLED</paymentStatus>
+</OrderPaymentPreference>
+<CreditCard>
+    <cardNumber>4111 1111 1111 1111</cardNumber>
+    <cardType>CCT_VISA</cardType>
+  
+    
+    <firstNameOnCard>Mark</firstNameOnCard>
+    <lastNameOnCard>Tailor</lastNameOnCard>
+    <paymentMethodId>9015</paymentMethodId>
+    <titleOnCard>Mark.Tailor</titleOnCard>
+</CreditCard>
+<OrderHeader>
+    <orderId>third_order</orderId>
+    <orderTypeId>SALES_ORDER</orderTypeId>
+    
+    <salesChannelEnumId>WEB_SALES_CHANNEL</salesChannelEnumId>
+    <productStoreId>9000</productStoreId>
+    <statusId>ORDER_CANCELLED</statusId>
+    
+</OrderHeader>
+
+<OrderItem>
+    <orderId>third_order</orderId>
+    <orderItemSeqId>1</orderItemSeqId>
+    <statusId>ITEM_CANCELLED</statusId>
+   
+</OrderItem>
+
+````
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
 
 
 
@@ -636,179 +537,215 @@ OrderShipment:
 shipmentId: HwmDemo1000
 ### Completed Order
 ```xml
-<OrderHeader 
-         orderId="first_order"
-         orderTypeId="SALES_ORDER"
-         orderName="personal_order"
-         salesChannelEnumId="WEB_SALES_CHANNEL"
-         orderDate="2024-01-31 15:05:00"
-         createdDate="2024-01-31 15:35:00"
-         productStoreId="9000"
-         currencyUom="USD"
-         statusId="ORDER_COMPLETED"
-         createdBy="pawan@11"
-         webSiteId="WebStore"
-/>
+```xml
+<OrderHeader>
+    <orderId>fourth_order</orderId>
+    <orderTypeId>SALES_ORDER</orderTypeId>
+    <orderName>personal_order</orderName>
+    <salesChannelEnumId>WEB_SALES_CHANNEL</salesChannelEnumId>
+    <orderDate>2024-01-31 15:05:00</orderDate>
+    <createdDate>2024-01-31 15:35:00</createdDate>
+    <productStoreId>9000</productStoreId>
+    <currencyUom>USD</currencyUom>
+    <statusId>ORDER_COMPLETED</statusId>
+    <createdBy>pawan@11</createdBy>
+    <webSiteId>WebStore</webSiteId>
+</OrderHeader>
 ```
+
 Output in order manager 
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/b0bcb4ab-32f1-4673-a230-3bbbe1a702c9)
-### Add product to order item
-``` xml
- <OrderItem  
-           orderId="first_order "
-           orderItemSeqId="1"
-           orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_COMPLETED"
-           productId="product121"
-           quantity="1"
-           unitPrice="12"
-/>
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/888a8bb1-e58e-4a34-8279-4f3620970357)
+
+### Assign status to order
+```xml
+<OrderStatus>
+    <orderId>fourth_order</orderId>
+    <orderStatusId>8000</orderStatusId>
+    <statusId>ORDER_COMPLETED</statusId>
+    <statusUserLogin>pawan@11</statusUserLogin>
+</OrderStatus>
 ```
+### Add product to order item
+```xml
+<OrderItem>
+    <orderId>fourth_order</orderId>
+    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
+    <statusId>ITEM_COMPLETED</statusId>
+    <productId>product121</productId>
+    <quantity>1</quantity>
+    <unitPrice>12</unitPrice>
+</OrderItem>
+```
+
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/938020c4-d3c0-418d-8087-92fcfe77a3b8)
-``` XML
- <OrderItem 
-           orderId="first_order"
-           orderItemSeqId="2"
-           orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_COMPLETED"
-           productId="ppp11"
-           quantity="1"
-           unitPrice="12"
-/>
+```xml
+<OrderItem>
+    <orderId>fourth_order</orderId>
+    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
+    <statusId>ITEM_COMPLETED</statusId>
+    <productId>product121</productId>
+    <quantity>1</quantity>
+    <unitPrice>12</unitPrice>
+</OrderItem>
 ```
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6fec5c66-49fd-4de5-9eed-77eea3a3f2a8)
 
 
+### Created party and then person 
+```xml
+<Party>
+    <partyId>Mark_Tailor</partyId>
+    <partyTypeId>PERSON</partyTypeId>
+    <statusId>PARTY_ENABLED</statusId>
+</Party>
+
+<Person>
+    <partyId>Mark_Tailor</partyId>
+    <firstName>Mark</firstName>
+    <lastName>Tailor</lastName>
+</Person>
+```
+
 
 ## Assign the role to the party 
-``` xml
-    
-<PartyRole 
-          partyId="Mark_Tailor" 
-          roleTypeId="CUSTOMER"/> 
+```xml
+<PartyRole>
+    <partyId>Mark_Tailor</partyId>
+    <roleTypeId>CUSTOMER</roleTypeId>
+</PartyRole>
 
-
-<OrderRole 
-          partyId="Mark_Tailor" 
-          orderId="second_order" 
-          roleTypeId="CUSTOMER" 
-/>
+<OrderRole>
+    <partyId>Mark_Tailor</partyId>
+    <orderId>fourth_order</orderId>
+    <roleTypeId>CUSTOMER</roleTypeId>
+</OrderRole>
 ```
+
 output in order manager 
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/5ea7b55f-3d16-43a5-b8e1-d4eed3cd2c83)
 
 ## Contact mech for shipping address and billing address
+```xml
+<ContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechTypeId>POSTAL_ADDRESS</contactMechTypeId>
+</ContactMech>
+
+<PostalAddress>
+    <address1>HotWax Media Inc.</address1>
+    <address2>136 S MAIN ST #A200 Salt Lake City, UT, USA</address2>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <countryGeoId>USA</countryGeoId>
+    <postalCode>84101</postalCode>
+</PostalAddress>
+
+<OrderContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechPurposeTypeId>SHIPPING_LOCATION</contactMechPurposeTypeId>
+    <orderId>fourth_order</orderId>
+</OrderContactMech>
+
+<OrderContactMech>
+    <contactMechId>SHIP_ADD</contactMechId>
+    <contactMechPurposeTypeId>BILLING_LOCATION</contactMechPurposeTypeId>
+    <orderId>fourth_order</orderId>
+</OrderContactMech>
 ```
-<ContactMech 
-          contactMechId="SHIP_ADD"
-          contactMechTypeId="POSTAL_ADDRESS" 
-/> 
 
-
- <PostalAddress 
-               address1="HotWax Media Inc." 
-               address2=" 136 S MAIN ST #A200 Salt Lake City, UT, USA"  
-               contactMechId="SHIP_ADD" 
-               countryGeoId="USA" 
-               postalCode="84101"
-/>  
-<OrderContactMech 
-                contactMechId="SHIP_ADD" 
-                contactMechPurposeTypeId="SHIPPING_LOCATION" 
-                orderId="first_order"/> 
-                
-
-<OrderContactMech 
-                contactMechId="SHIP_ADD" 
-                contactMechPurposeTypeId="BILLING_LOCATION" 
-                orderId="first_order"/> 
-
-```
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/94c507ba-7286-486e-8e29-71dfde979e28)
 
 ## Contact mech for shipping address and billing phone number
-``` xml
-<ContactMech
-                contactMechId="PHONE_NUMBER" 
-                contactMechTypeId="TELECOM_NUMBER" 
-/>  
+```xml
+<ContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechTypeId>TELECOM_NUMBER</contactMechTypeId>
+</ContactMech>
 
+<TelecomNumber>
+    <areaCode>84101</areaCode>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactNumber>8884051667</contactNumber>
+</TelecomNumber>
 
-<TelecomNumber 
-            areaCode="84101" 
-            contactMechId="PHONE_NUMBER" 
-            contactNumber=" 8777364080"
-/> 
+<OrderContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechPurposeTypeId>PHONE_BILLING</contactMechPurposeTypeId>
+    <orderId>fourth_order</orderId>
+</OrderContactMech>
 
-<OrderContactMech 
-                contactMechId="PHONE_NUMBER" 
-                contactMechPurposeTypeId="PHONE_BILLING" 
-                orderId="first_order"/> 
-
-
-<OrderContactMech 
-                contactMechId="PHONE_NUMBER" 
-                contactMechPurposeTypeId="PHONE_SHIPPING" 
-                orderId="first_order"/> 
-
+<OrderContactMech>
+    <contactMechId>PHONE_NUMBER</contactMechId>
+    <contactMechPurposeTypeId>PHONE_SHIPPING</contactMechPurposeTypeId>
+    <orderId>fourth_order</orderId>
+</OrderContactMech>
 ```
+
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/cc12cd88-2e6f-4e45-86a6-67fab4e1daf0)
 
 ## Contact mech for email address 
-``` xml
+```xml
+<ContactMech>
+    <contactMechId>EMAIL</contactMechId>
+    <contactMechTypeId>EMAIL_ADDRESS</contactMechTypeId>
+    <infoString>patidarpawan944@gmail.com</infoString>
+</ContactMech>
 
-<ContactMech 
-            contactMechId="EMAIL" 
-            contactMechTypeId="EMAIL_ADDRESS" 
-            infoString="patidarpawan944@gmail.com"
-/>
-
-
-<OrderContactMech 
-                contactMechId="EMAIL" 
-                contactMechPurposeTypeId="BILLING_EMAIL" 
-                orderId="first_order"
-/> 
+<OrderContactMech>
+    <contactMechId>EMAIL</contactMechId>
+    <contactMechPurposeTypeId>BILLING_EMAIL</contactMechPurposeTypeId>
+    <orderId>fourth_order</orderId>
+</OrderContactMech>
 ```
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/e69e99ae-be86-4866-8006-819cc43f69dc)
 
 ## Added shiping method 
-``` xml
-<OrderItemShipGroup 
-            carrierPartyId="UPS" 
-            carrierRoleTypeId="CARRIER"  
-            orderId="first_order" 
-            shipGroupSeqId="1" 
-            shipmentMethodTypeId="GROUND"
-/> 
+```xml
+<OrderItemShipGroup>
+    <carrierPartyId>UPS</carrierPartyId>
+    <carrierRoleTypeId>CARRIER</carrierRoleTypeId>
+    <orderId>fourth_order</orderId>
+    <shipGroupSeqId>1</shipGroupSeqId>
+    <shipmentMethodTypeId>GROUND</shipmentMethodTypeId>
+</OrderItemShipGroup>
 ```
+
 output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/6a601066-8217-4cbf-ac52-43d050e2b428)
 
 ## Added payment method 
-``` xml 
+```xml
+<PaymentMethod>
+    <partyId>Mark_Tailor</partyId>
+    <paymentMethodId>9015</paymentMethodId>
+    <paymentMethodTypeId>CREDIT_CARD</paymentMethodTypeId>
+</PaymentMethod>
 
-<PaymentMethod 
-            partyId="Mark_Tailor" 
-            paymentMethodId="9015" 
-            paymentMethodTypeId="CREDIT_CARD"
-/>
+<OrderPaymentPreference>
+    <createdByUserLogin>pawan@11</createdByUserLogin>
+    <orderId>fourth_order</orderId>
+    <orderPaymentPreferenceId>10001</orderPaymentPreferenceId>
+    <paymentMethodId>9015</paymentMethodId>
+    <paymentMethodTypeId>CREDIT_CARD</paymentMethodTypeId>
+    <paymentStatus>PAYMENT_SETTLED</paymentStatus>
+</OrderPaymentPreference>
+<CreditCard>
+    <cardNumber>4111 1111 1111 1111</cardNumber>
+    <cardType>CCT_AMERICANEXPRESS</cardType>
+  
+    
+    <firstNameOnCard>Mark</firstNameOnCard>
+    <lastNameOnCard>Tailor</lastNameOnCard>
+    <paymentMethodId>9015</paymentMethodId>
+    <titleOnCard>Mark.Tailor</titleOnCard>
+</CreditCard>
 
-
-<OrderPaymentPreference 
-            createdByUserLogin="pawan@11" 
-            orderId="first_order" 
-            orderPaymentPreferenceId="10001" 
-            paymentMethodId="9015" 
-            paymentMethodTypeId="CREDIT_CARD" 
-            paymentStatus="PAYMENT_SETTLED"
-/> 
-```
+````
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
-
 
 
