@@ -29,13 +29,13 @@ Output in order manager
            unitPrice="12"
 />
 output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/d73deef1-dd20-416e-a6a0-13b84ac19561)
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/938020c4-d3c0-418d-8087-92fcfe77a3b8)
 
  <OrderItem 
            orderId="first_order"
            orderItemSeqId="2"
            orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_CANCELLED"
+           statusId="ITEM_CREATED"
            productId="ppp11"
            quantity="1"
            unitPrice="12"
@@ -159,7 +159,7 @@ output in order manager
 ## Added shiping method 
 ``` xml
 <OrderItemShipGroup 
-            carrierPartyId="FEDEX" 
+            carrierPartyId="UPS" 
             carrierRoleTypeId="CARRIER"  
             orderId="first_order" 
             shipGroupSeqId="1" 
