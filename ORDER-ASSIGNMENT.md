@@ -1,4 +1,17 @@
 ## Activity 1
+Create a person by name Mark Tailor.
+Assign Customer role to created person.
+Change name of the person to Mark K Tailor.
+Add email address to customer profile.
+Add Billing phone to customer profile.
+Add Shipping phone to customer profile.
+Add Shipping Address to customer profile.
+Add Billing Address to customer profile.
+Make billing and shipping address same.
+Change the purpose of billing address to General correspondence address.
+Delete(Expire) email address and create new.
+Delete(Expire) billing address and add new.
+Delete(Expire) shipping address and add new.
 ### Created Order
 ```xml
 <OrderHeader 
@@ -193,7 +206,19 @@ output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
 
 ## Activity 2
-
+Create a person by name John Liston.
+Assign Customer role to created person.
+Change name of the person to John D Liston.
+Add email address to customer profile.
+Add Billing phone to customer profile.
+Add Shipping phone to customer profile.
+Add Shipping Address to customer profile.
+Add Billing Address to customer profile.
+Make billing and shipping address same.
+Change the purpose of billing address to General correspondence address.
+Delete(Expire) email address and create new.
+Delete(Expire) billing address and add new.
+Delete(Expire) shipping address and add new.
 ### Second order approved 
 ``` xml
 <OrderHeader 
@@ -372,7 +397,24 @@ output in order manager
 
 
 ## Activity 3
-
+Create a person by name John Hays.
+Assign Customer role to created person.
+Change name of the person to John B Hays.
+Add email address to customer profile.
+Add Billing phone to customer profile.
+Add Shipping phone to customer profile.
+Add Shipping phone to customer profile.
+Add Shipping Address to customer profile.
+Add Billing Address to customer profile.
+Make billing and shipping address same.
+Change the purpose of billing address to General correspondence address.
+Create credit cart for this customer.
+Add userlogin for the created party in the system.
+Assign a security group for accessing partymgr application to the created userLogin.
+Check access for created user login to partymgr application.
+Delete(Expire) email address and create new.
+Delete(Expire) billing address and add new.
+Delete(Expire) shipping address and add new.
 ### Second order created 
 ``` xml
 <OrderHeader 
@@ -551,7 +593,24 @@ output in order manager
 
 
 ## ACTIVITY 4
-
+Create a person by name John Hays.
+Assign Customer role to created person.
+Change name of the person to John B Hays.
+Add email address to customer profile.
+Add Billing phone to customer profile.
+Add Shipping phone to customer profile.
+Add Shipping phone to customer profile.
+Add Shipping Address to customer profile.
+Add Billing Address to customer profile.
+Make billing and shipping address same.
+Change the purpose of billing address to General correspondence address.
+Create credit cart for this customer.
+Add userlogin for the created party in the system.
+Assign a security group for accessing partymgr application to the created userLogin.
+Check access for created user login to partymgr application.
+Delete(Expire) email address and create new.
+Delete(Expire) billing address and add new.
+Delete(Expire) shipping address and add new.
 ### Completed Order
 ```xml
 <OrderHeader 
