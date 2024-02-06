@@ -922,6 +922,4 @@ output in order manager
 </CreditCard>
 
 ````
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
-
-
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/f825a132-1d72-4701-a8c8-d84cb1a3b496)
