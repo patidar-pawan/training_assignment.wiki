@@ -24,7 +24,7 @@ Output in order manager
            orderId="first_order "
            orderItemSeqId="1"
            orderItemTypeId="WORK_ORDER_ITEM"
-           statusId="ITEM_CANCELLED"
+           statusId="ITEM_CREATED"
            productId="product121"
            quantity="1"
            unitPrice="12"
