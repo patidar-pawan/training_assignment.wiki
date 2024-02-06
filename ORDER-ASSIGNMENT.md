@@ -468,8 +468,7 @@ output in order manager
 ```
 
 Output in order manager 
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/888a8bb1-e58e-4a34-8279-4f3620970357)
-
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/d3507275-f11b-4485-9156-ad975617ed90)
 ### Assign status to order
 ```xml
 <OrderStatus>
@@ -690,8 +689,7 @@ output in order manager
 </OrderItem>
 
 ```
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
-
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/a63fa41a-2706-4d12-adf6-5cf1f301b976)
 ## ACTIVITY 4
 Order Id: HWMDEMO1001
 Order Status: Completed
@@ -738,8 +736,7 @@ shipmentId: HwmDemo1000
 ```
 
 Output in order manager 
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/888a8bb1-e58e-4a34-8279-4f3620970357)
-
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/4af69b83-5c8e-452b-99aa-fcb97ac4c1be)
 ### Assign status to order
 ```xml
 <OrderStatus>
