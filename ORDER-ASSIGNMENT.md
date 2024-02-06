@@ -525,9 +525,6 @@ output in order manager
 /> 
 ``` 
 output in order manager 
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/1e43a593-a3ae-46a8-8fa8-79c5a17b86c6)
-
-
 <PaymentMethod 
             partyId="Mark_Tailor" 
             paymentMethodId="9015" 
@@ -543,6 +540,12 @@ output in order manager
             paymentMethodTypeId="EXD_COM" 
             paymentStatus="PAYMENT_SETTLED"
 /> 
+<OrderHeader 
+         orderId="third_order"
+         
+         statusId="ORDER_CANCELLED"
+/>
+![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/9e492aec-d909-4220-972e-3ef707e6d1a6)
 
 
 
