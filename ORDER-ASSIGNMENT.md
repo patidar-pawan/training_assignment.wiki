@@ -1,17 +1,24 @@
 ## Activity 1
-Create a person by name Mark Tailor.
-Assign Customer role to created person.
-Change name of the person to Mark K Tailor.
-Add email address to customer profile.
-Add Billing phone to customer profile.
-Add Shipping phone to customer profile.
-Add Shipping Address to customer profile.
-Add Billing Address to customer profile.
-Make billing and shipping address same.
-Change the purpose of billing address to General correspondence address.
-Delete(Expire) email address and create new.
-Delete(Expire) billing address and add new.
-Delete(Expire) shipping address and add new.
+Order Id: HWMDEMO1000
+Order Status: Created
+Order Items: any two products from catalog.
+Order Items Status: Created
+Customer Name: Mark Tailor
+Shipping Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
+Email Address: mark.tailor@hotwaxmedia.com
+Shipping Method: UPS Ground
+Billing Method: Credit Card - Visa 4111 1111 1111 1111
+Billing Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
 ### Created Order
 ```xml
 <OrderHeader 
@@ -206,20 +213,26 @@ output in order manager
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/c2934073-d93d-4a17-990c-8e7fccea7dc5)
 
 ## Activity 2
-Create a person by name John Liston.
-Assign Customer role to created person.
-Change name of the person to John D Liston.
-Add email address to customer profile.
-Add Billing phone to customer profile.
-Add Shipping phone to customer profile.
-Add Shipping Address to customer profile.
-Add Billing Address to customer profile.
-Make billing and shipping address same.
-Change the purpose of billing address to General correspondence address.
-Delete(Expire) email address and create new.
-Delete(Expire) billing address and add new.
-Delete(Expire) shipping address and add new.
-### Second order approved 
+Order Id: HWMDEMO1001
+Order Status: Approved
+Order Items: any two products from catalog.
+Order Items Status: Approved
+Customer Name: Mark Tailor
+Shipping Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT,USA
+Zip: 84101
+Phone: 877.736.4080
+Email Address: mark.tailor@hotwaxmedia.com
+Shipping Method: UPS Ground
+Billing Method: Credit Card - Discover
+Billing Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
 ``` xml
 <OrderHeader 
          orderId="second_order"
@@ -397,24 +410,26 @@ output in order manager
 
 
 ## Activity 3
-Create a person by name John Hays.
-Assign Customer role to created person.
-Change name of the person to John B Hays.
-Add email address to customer profile.
-Add Billing phone to customer profile.
-Add Shipping phone to customer profile.
-Add Shipping phone to customer profile.
-Add Shipping Address to customer profile.
-Add Billing Address to customer profile.
-Make billing and shipping address same.
-Change the purpose of billing address to General correspondence address.
-Create credit cart for this customer.
-Add userlogin for the created party in the system.
-Assign a security group for accessing partymgr application to the created userLogin.
-Check access for created user login to partymgr application.
-Delete(Expire) email address and create new.
-Delete(Expire) billing address and add new.
-Delete(Expire) shipping address and add new.
+Order Id: HWMDEMO1001
+Order Status: Cancelled
+Order Items: any two products from catalog.
+Order Items Status: Cancelled
+Customer Name: Mark Tailor
+Shipping Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
+Email Address: mark.tailor@hotwaxmedia.com
+Shipping Method: FEDEX Ground
+Billing Method: COD
+Billing Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
 ### Second order created 
 ``` xml
 <OrderHeader 
@@ -593,24 +608,32 @@ output in order manager
 
 
 ## ACTIVITY 4
-Create a person by name John Hays.
-Assign Customer role to created person.
-Change name of the person to John B Hays.
-Add email address to customer profile.
-Add Billing phone to customer profile.
-Add Shipping phone to customer profile.
-Add Shipping phone to customer profile.
-Add Shipping Address to customer profile.
-Add Billing Address to customer profile.
-Make billing and shipping address same.
-Change the purpose of billing address to General correspondence address.
-Create credit cart for this customer.
-Add userlogin for the created party in the system.
-Assign a security group for accessing partymgr application to the created userLogin.
-Check access for created user login to partymgr application.
-Delete(Expire) email address and create new.
-Delete(Expire) billing address and add new.
-Delete(Expire) shipping address and add new.
+Order Id: HWMDEMO1001
+Order Status: Completed
+Order Items: any two products from catalog.
+Order Items Status: Completed
+Customer Name: Mark Tailor
+Shipping Address:
+HotWax Media Inc.
+307 W 200 S
+Suite 4003
+Salt Lake City, UT
+Zip: 84101
+Phone: 888.405.2667
+Email Address: mark.tailor@hotwaxmedia.com
+Shipping Method: UPS Ground
+Billing Method: Credit Card - AMEX
+Billing Address:
+HotWax Media Inc.
+307 W 200 S
+Suite 4003
+Salt Lake City, UT
+Zip: 84101
+Phone: 888.405.2667
+
+OrderShipment:
+
+shipmentId: HwmDemo1000
 ### Completed Order
 ```xml
 <OrderHeader 
