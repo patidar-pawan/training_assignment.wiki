@@ -688,28 +688,28 @@ output in order manager
 ```
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/a63fa41a-2706-4d12-adf6-5cf1f301b976)
 ## ACTIVITY 4
-Order Id: HWMDEMO1001
-Order Status: Completed
-Order Items: any two products from catalog.
-Order Items Status: Completed
-Customer Name: Mark Tailor
-Shipping Address:
+*Order Id: HWMDEMO1001
+*Order Status: Completed
+*Order Items: any two products from catalog.
+*Order Items Status: Completed
+*Customer Name: Mark Tailor
+*Shipping Address:
 HotWax Media Inc.
-307 W 200 S
-Suite 4003
-Salt Lake City, UT
-Zip: 84101
-Phone: 888.405.2667
-Email Address: mark.tailor@hotwaxmedia.com
-Shipping Method: UPS Ground
-Billing Method: Credit Card - AMEX
-Billing Address:
-HotWax Media Inc.
-307 W 200 S
-Suite 4003
-Salt Lake City, UT
-Zip: 84101
-Phone: 888.405.2667
+> 307 W 200 S`
+> Suite 4003`
+> Salt Lake City, UT`
+> Zip: 84101`
+*Phone: 888.405.2667
+*Email Address: mark.tailor@hotwaxmedia.com
+*Shipping Method: UPS Ground
+*Billing Method: Credit Card - AMEX
+*Billing Address:
+> HotWax Media Inc.
+> 307 W 200 S
+> Suite 4003
+> Salt Lake City, UT
+> Zip: 84101
+*Phone: 888.405.2667
 OrderShipment:
 shipmentId: HwmDemo1000
 ### Completed Order
