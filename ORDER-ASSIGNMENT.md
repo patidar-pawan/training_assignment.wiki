@@ -832,7 +832,6 @@ output in order manager
 ```
 
 output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/94c507ba-7286-486e-8e29-71dfde979e28)
 
 ### Contact mech for shipping address and billing phone number
 ```xml
