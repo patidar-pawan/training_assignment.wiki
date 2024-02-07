@@ -599,8 +599,6 @@ output in order manager
 </OrderContactMech>
 ```
 
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/cc12cd88-2e6f-4e45-86a6-67fab4e1daf0)
 
 ### Contact mech for email address 
 ```xml
@@ -670,7 +668,7 @@ output in order manager
 </OrderHeader>
 
 <OrderItem>
-    <orderId>WMDEMO1001</orderId>
+    <orderId>third_order</orderId>
     <orderItemSeqId>1</orderItemSeqId>
     <statusId>ITEM_CANCELLED</statusId>
     <productId>100005</productId>
@@ -679,7 +677,7 @@ output in order manager
 </OrderItem>
 
 <OrderItem>
-    <orderId>WMDEMO1001</orderId>
+    <orderId>third_order</orderId>
     <orderItemSeqId>2</orderItemSeqId>
     <statusId>ITEM_CANCELLED</statusId>
     <productId>100006</productId>
@@ -690,12 +688,12 @@ output in order manager
 ```
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/a63fa41a-2706-4d12-adf6-5cf1f301b976)
 ## ACTIVITY 4
-*Order Id: HWMDEMO1001
-*Order Status: Completed
-*Order Items: any two products from catalog.
-*Order Items Status: Completed
-*Customer Name: Mark Tailor
-*Shipping Address:
+* Order Id: HWMDEMO1001
+* Order Status: Completed
+* Order Items: any two products from catalog.
+* Order Items Status: Completed
+* Customer Name: Mark Tailor
+* Shipping Address:
 HotWax Media Inc.
 > 307 W 200 S`
 > Suite 4003`
@@ -863,7 +861,6 @@ output in order manager
 ```
 
 output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/cc12cd88-2e6f-4e45-86a6-67fab4e1daf0)
 
 ### Contact mech for email address 
 ```xml
