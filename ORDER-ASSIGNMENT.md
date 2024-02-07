@@ -657,7 +657,7 @@ output in order manager
     <titleOnCard>Mark.Tailor</titleOnCard>
 </CreditCard>
 <OrderHeader>
-    <orderId>WMDEMO1001</orderId>
+    <orderId>third_order</orderId>
     <orderTypeId>SALES_ORDER</orderTypeId>
     <orderName>DEMO_ORDER</orderName>
     <salesChannelEnumId>WEB_SALES_CHANNEL</salesChannelEnumId>
