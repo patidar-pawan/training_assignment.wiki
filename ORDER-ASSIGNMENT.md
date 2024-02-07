@@ -448,8 +448,9 @@ output in order manager
     <paymentStatus>PAYMENT_SETTLED</paymentStatus>
 </OrderPaymentPreference>
 <CreditCard cardNumber="4111 1111 1111 1111" cardType="CCT_DISCOVER" companyNameOnCard="HotWax Systems" expireDate="3/2027" firstNameOnCard="Mark" lastNameOnCard="Tailor" paymentMethodId="1000" titleOnCard="Mark.Tailor"/>
-``![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/dd96da1e-c48d-439a-9230-ecb8a36ef729)```xml
+``![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/dd96da1e-c48d-439a-9230-ecb8a36ef729)
 ## Activity 3
+```xml
 <OrderHeader>
     <orderId>third_order</orderId>
     <orderTypeId>SALES_ORDER</orderTypeId>
