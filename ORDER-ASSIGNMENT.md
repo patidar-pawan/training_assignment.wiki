@@ -763,10 +763,10 @@ output in order manager
 ```xml
 <OrderItem>
     <orderId>fourth_order</orderId>
-    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemSeqId>2</orderItemSeqId>
     <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
     <statusId>ITEM_COMPLETED</statusId>
-    <productId>product121</productId>
+    <productId>ppp11</productId>
     <quantity>1</quantity>
     <unitPrice>12</unitPrice>
 </OrderItem>
@@ -800,7 +800,7 @@ output in order manager
 <OrderRole>
     <partyId>Mark_Tailor</partyId>
     <orderId>fourth_order</orderId>
-    <roleTypeId>CUSTOMER</roleTypeId>
+    <roleTypeId>BILL_TO_CUSTOMER</roleTypeId>
 </OrderRole>
 ```
 
