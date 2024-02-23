@@ -703,17 +703,17 @@ HotWax Media Inc.
 > Suite 4003`
 > Salt Lake City, UT`
 > Zip: 84101`
-*Phone: 888.405.2667
-*Email Address: mark.tailor@hotwaxmedia.com
-*Shipping Method: UPS Ground
-*Billing Method: Credit Card - AMEX
-*Billing Address:
+* Phone: 888.405.2667
+* Email Address: mark.tailor@hotwaxmedia.com
+* Shipping Method: UPS Ground
+* Billing Method: Credit Card - AMEX
+* Billing Address:
 > HotWax Media Inc.
 > 307 W 200 S
 > Suite 4003
 > Salt Lake City, UT
 > Zip: 84101
-*Phone: 888.405.2667
+* Phone: 888.405.2667
 OrderShipment:
 shipmentId: HwmDemo1000
 ### Completed Order
