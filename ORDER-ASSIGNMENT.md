@@ -512,10 +512,10 @@ output in order manager
 ```xml
 <OrderItem>
     <orderId>third_order</orderId>
-    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemSeqId>2</orderItemSeqId>
     <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
     <statusId>ITEM_CREATED</statusId>
-    <productId>product121</productId>
+    <productId>ppp11</productId>
     <quantity>1</quantity>
     <unitPrice>12</unitPrice>
 </OrderItem>
@@ -549,7 +549,7 @@ output in order manager
 <OrderRole>
     <partyId>Mark_Tailor</partyId>
     <orderId>third_order</orderId>
-    <roleTypeId>CUSTOMER</roleTypeId>
+    <roleTypeId>BILL_TO_CUSTOMER</roleTypeId>
 </OrderRole>
 ```
 
@@ -584,10 +584,8 @@ output in order manager
 </OrderContactMech>
 ```
 
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/94c507ba-7286-486e-8e29-71dfde979e28)
 
-### Contact mech for shipping address and billing phone number
+### Contact mech for shipping  and billing phone number
 ```xml
 <ContactMech>
     <contactMechId>PHONE_NUMBER</contactMechId>
@@ -657,17 +655,9 @@ output in order manager
     <orderId>third_order</orderId>
     <orderPaymentPreferenceId>10001</orderPaymentPreferenceId>
     <paymentMethodId>9015</paymentMethodId>
-    <paymentMethodTypeId>CREDIT_CARD</paymentMethodTypeId>
+    <paymentMethodTypeId>CASE</paymentMethodTypeId>
     <paymentStatus>PAYMENT_SETTLED</paymentStatus>
 </OrderPaymentPreference>
-<CreditCard>
-    <cardNumber>4111 1111 1111 1111</cardNumber>
-    <cardType>CCT_VISA</cardType>
-    <firstNameOnCard>Mark</firstNameOnCard>
-    <lastNameOnCard>Tailor</lastNameOnCard>
-    <paymentMethodId>9015</paymentMethodId>
-    <titleOnCard>Mark.Tailor</titleOnCard>
-</CreditCard>
 <OrderHeader>
     <orderId>third_order</orderId>
     <orderTypeId>SALES_ORDER</orderTypeId>
@@ -685,7 +675,7 @@ output in order manager
     <orderId>third_order</orderId>
     <orderItemSeqId>1</orderItemSeqId>
     <statusId>ITEM_CANCELLED</statusId>
-    <productId>100005</productId>
+    <productId>product121</productId>
     <quantity>1</quantity>
     <unitPrice>300</unitPrice>
 </OrderItem>
@@ -694,7 +684,7 @@ output in order manager
     <orderId>third_order</orderId>
     <orderItemSeqId>2</orderItemSeqId>
     <statusId>ITEM_CANCELLED</statusId>
-    <productId>100006</productId>
+    <productId>ppp11</productId>
     <quantity>1</quantity>
     <unitPrice>1000</unitPrice>
 </OrderItem>
