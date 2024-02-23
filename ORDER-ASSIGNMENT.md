@@ -445,6 +445,26 @@ output in order manager
 ```
 ![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/dd96da1e-c48d-439a-9230-ecb8a36ef729)
 ## Activity 3
+* Order Id: HWMDEMO1001
+* Order Status: Cancelled
+* Order Items: any two products from catalog.
+* Order Items Status: Cancelled
+* Customer Name: Mark Tailor
+* Shipping Address:
+> HotWax Media Inc.
+> 136 S MAIN ST #A200
+> Salt Lake City, UT, USA
+* Zip: 84101
+* Phone: 877.736.4080
+* Email Address: mark.tailor@hotwaxmedia.com
+* Shipping Method: FEDEX Ground
+* Billing Method: COD
+* Billing Address:
+> HotWax Media Inc.
+> 136 S MAIN ST #A200
+> Salt Lake City, UT, USA
+* Zip: 84101
+* Phone: 877.736.4080
 ```xml
 <OrderHeader>
     <orderId>third_order</orderId>
