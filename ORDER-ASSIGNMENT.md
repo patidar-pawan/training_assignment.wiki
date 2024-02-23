@@ -293,10 +293,10 @@ output in order manager
 ```xml
 <OrderItem>
     <orderId>second_order</orderId>
-    <orderItemSeqId>1</orderItemSeqId>
+    <orderItemSeqId>2</orderItemSeqId>
     <orderItemTypeId>WORK_ORDER_ITEM</orderItemTypeId>
     <statusId>ITEM_APPROVED</statusId>
-    <productId>product121</productId>
+    <productId>ppp11</productId>
     <quantity>1</quantity>
     <unitPrice>12</unitPrice>
 </OrderItem>
@@ -324,7 +324,7 @@ output in order manager
 ```xml
 <PartyRole>
     <partyId>Mark_Tailor</partyId>
-    <roleTypeId>CUSTOMER</roleTypeId>
+    <roleTypeId>BILL_T0_CUSTOMER</roleTypeId>
 </PartyRole>
 
 <OrderRole>
@@ -364,9 +364,6 @@ output in order manager
     <orderId>second_order</orderId>
 </OrderContactMech>
 ```
-
-output in order manager
-![image](https://github.com/patidar-pawan/training_assignment/assets/116065145/94c507ba-7286-486e-8e29-71dfde979e28)
 
 ### Contact mech for shipping address and billing phone number
 ```xml
